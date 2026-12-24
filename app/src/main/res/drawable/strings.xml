@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Homework_4</string>
+    <string name="sorting">Сортировка</string>
+    <string name="choosen">Выбрано</string>
+    <string name="forward">Вперед</string>
+    <string name="finish">Завершить</string>
+    <string name="back">Назад</string>
+    <string name="id">ID: %1$d</string>
+    <string name="date">Дата: %1$s</string>
+    <string name="slide">Слайд %1$d</string>
+</resources>
